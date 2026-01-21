@@ -2,7 +2,8 @@ GitHub User Search App
 
 A simple React app to search for GitHub users and displays basic profile information like avatar, username, and account creation year.
 
-Features
+
+Features:
 
 Search GitHub users by username.
 
@@ -12,7 +13,8 @@ Handles errors when a user is not found.
 
 Loading indicator while fetching data.
 
-Technologies Used
+
+Technologies Used:
 
 React
 
